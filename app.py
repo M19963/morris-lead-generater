@@ -16,6 +16,8 @@ PAGE_NAME = "Morris Nama - Affiliat System"
 TOKEN_FILE = "/tmp/linkedin_token.json"
 
 # 4 rotating posts for OLSP - auto-post daily picks one randomly
+
+# 8 rotating posts for OLSP - auto-post daily picks one randomly
 POST_TEMPLATES = [
     f"""🚀 Earn your first commission online, even if you've never sold anything.
 
@@ -102,8 +104,105 @@ The MegaLink: small early wins create momentum.
 Want to see how it works?
 👉 {MEGALINK_URL}
 
-#AffiliateMarketing #MakeMoneyOnline #OLSP #SideHustle #Zambia #EarnOnline"""
+#AffiliateMarketing #MakeMoneyOnline #OLSP #SideHustle #Zambia #EarnOnline""",
+
+    f"""I was skeptical too... $7 to make money online? Sounds too good.
+
+Then I watched the 2 training videos inside MegaLink and got paid $5 each. That's $10 back instantly.
+
+Then I joined 4 live classes - $5 each = $20 more.
+
+$30 total - before I sold anything.
+
+The system:
+✅ Tracks every click on my link {MEGALINK_URL}
+✅ Shows me where leads come from
+✅ Pays 100% commissions
+✅ AI writes my daily posts so I don't get stuck
+
+From Lusaka, Zambia - working from my phone between jobs.
+
+If you're tired of watching others win, comment 'HOW' or check my link.
+
+#OLSP #MegaLink #Testimonial #AffiliateMarketing #Zambia""",
+
+    f"""Is MegaLink legit? I get this question daily.
+
+Facts:
+
+- Price: $7 one-time (not monthly)
+- You get: Tracked link + training + live coaching
+- Payback: Up to $30 for completing training (2 videos + 4 lives)
+- Commission: 100% on MegaLink sales
+- Guarantee: 30 days money back
+- Founder: Wayne Crow - 20+ years online
+- Community: Thousands active daily in Viral Hub
+
+What it is NOT:
+❌ Get rich quick
+❌ Pyramid (you get training + tools)
+❌ Need to recruit friends
+
+What it IS:
+✅ Learn while you earn
+✅ One link to share
+✅ Done-for-you tracking
+
+I use it. Link: {MEGALINK_URL}
+Questions? Comment below.
+
+#FAQ #OLSP #MegaLink #IsItLegit #AffiliateMarketing""",
+
+    f"""From Lusaka, Zambia to worldwide 🌍
+
+No office. No boss. Just my phone, my MegaLink, and 1 hour a day.
+
+Morning routine:
+- Check clicks on {MEGALINK_URL} 
+- Post AI-generated content (1 click)
+- Engage in Viral Hub (5 mins)
+- Attend live training if I can (Tue/Thu/Sat)
+
+Evening:
+- See new leads tracked automatically
+- Some watch training → I get $5
+- Some join → I get commission
+
+Not millions yet, but first commissions while learning? That's real.
+
+If you're in Zambia, Africa, or anywhere - one link works everywhere.
+
+Want same?
+👉 {MEGALINK_URL}
+
+#WorkFromHome #Lusaka #Zambia #OLSP #MegaLink #DigitalNomad #SideHustle""",
+
+    f"""⏰ Last chance to see this?
+
+LinkedIn doesn't show every post to everyone. So if you see this, take action.
+
+The MegaLink offer:
+- $7 today
+- Get up to $30 back for training (2 vids + 4 lives)
+- Keep 100% commissions
+- 30-day guarantee
+
+After 30 days, you either have proof or your money back. No risk.
+
+But after you scroll, this post is gone in feed.
+
+So:
+1. Save this post
+2. Click: {MEGALINK_URL}
+3. Watch first video (get $5 back)
+4. Comment 'STARTED' so I can help you
+
+From Morris Nama - I reply to every comment.
+
+#LastChance #OLSP #MegaLink #AffiliateMarketing #TakeAction #Zambia"""
 ]
+
+def save_token(token, person_id):
 
 def save_token(token, person_id):
     try:
