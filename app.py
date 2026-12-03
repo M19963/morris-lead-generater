@@ -15,7 +15,7 @@ MEGALINK_URL = "https://olsplink.com/p/1/316210"
 PAGE_NAME = "Morris Nama - Affiliat System"
 TOKEN_FILE = "/tmp/linkedin_token.json"
 
-# 4 rotating posts for OLSP - auto-post daily picks one randomly
+# 8 rotating posts for OLSP - auto-post daily picks one randomly
 
 # 8 rotating posts for OLSP - auto-post daily picks one randomly
 POST_TEMPLATES = [
@@ -203,8 +203,6 @@ From Morris Nama - I reply to every comment.
 ]
 
 def save_token(token, person_id):
-
-def save_token(token, person_id):
     try:
         with open(TOKEN_FILE, 'w') as f:
             json.dump({"access_token": token, "person_id": person_id, "saved_at": datetime.now().isoformat()}, f)
@@ -273,7 +271,7 @@ HTML = """
 {% endif %}
 </div>
 
-<div class="card"><h3>2. Today's Post Preview (Rotates daily among 4 templates)</h3>
+<div class="card"><h3>2. Today's Post Preview (Rotates daily among 8 templates)</h3>
 <textarea rows="14">{{ post }}</textarea>
 <p><small>Tomorrow will pick a different template automatically. 8 templates total to avoid LinkedIn duplicate detection.</small></p>
 </div>
