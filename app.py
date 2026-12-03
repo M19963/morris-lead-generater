@@ -275,13 +275,13 @@ HTML = """
 
 <div class="card"><h3>2. Today's Post Preview (Rotates daily among 4 templates)</h3>
 <textarea rows="14">{{ post }}</textarea>
-<p><small>Tomorrow will pick a different template automatically. 4 templates total to avoid LinkedIn duplicate detection.</small></p>
+<p><small>Tomorrow will pick a different template automatically. 8 templates total to avoid LinkedIn duplicate detection.</small></p>
 </div>
 
 <div class="card"><h3>3. How Daily Auto-Post Works (Free Tier Note)</h3>
 <ul>
 <li>✅ Scheduler runs at 05:00 UTC = 07:00 CAT Lusaka time</li>
-<li>✅ Picks random template from 4 OLSP posts (to avoid spam filter)</li>
+<li>✅ Picks random template from 8 OLSP posts (to avoid spam filter)</li>
 <li>✅ Posts to your LinkedIn automatically - even if your computer is off!</li>
 <li>⚠️ Free Render spins down after 15 mins - First daily post may be 50 sec late, but will still post. Upgrade to $7/month if you want exact 7am.</li>
 <li>⚠️ LinkedIn token expires after 60 days - You need to Login again every 2 months (LinkedIn rule)</li>
@@ -289,12 +289,16 @@ HTML = """
 </ul>
 </div>
 
-<div class="card"><h3>4. 4 Rotating Templates Included</h3>
+<div class="card"><h3>4. 8 Rotating Templates Included</h3>
 <ol>
 <li>Earn first commission - $30 before you sell</li>
 <li>Most courses take money and leave you - MegaLink pays you</li>
 <li>The gap - Why typical courses fail vs MegaLink loop</li>
 <li>Case studies - Beverly $16k, beginners getting proof</li>
+<li>Testimonial - I was skeptical too, got $30 back</li>
+<li>FAQ - Is MegaLink legit? Facts</li>
+<li>Lifestyle - From Lusaka to worldwide, phone + 1hr/day</li>
+<li>Urgency - Last chance, save this post</li>
 </ol>
 <p>All include your MegaLink: {{ link }}</p>
 </div>
